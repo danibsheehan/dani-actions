@@ -97,7 +97,7 @@ jobs:
           result-file: pr-guide.md
 
       - name: Post sticky PR guide comment
-        uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v2 branch
+        uses: marocchino/sticky-pull-request-comment@ce9fea08e4be7d9049893dc16adce10d344b6b2c # v2 branch
         with:
           header: pr-guide
           path: pr-guide.md

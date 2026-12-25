@@ -3,4 +3,4 @@ pytest-cov==7.1.0
 PyYAML==6.0.5
 ruff==0.17.8
 mypy==2.5.0
-types-PyYAML==6.0.12.20261217
+types-PyYAML==6.0.12.20261220
